@@ -1,4 +1,4 @@
- Diwali Sales Analysis – Exploratory Data Analysis (EDA)
+# Diwali Sales Analysis – Exploratory Data Analysis (EDA)
 
 ## Project Overview
 This project focuses on Exploratory Data Analysis (EDA) of Diwali sales data using Python. The analysis explores customer demographics, purchasing behaviour, sales trends, and product preferences to identify useful business insights.
@@ -42,16 +42,16 @@ The dataset CSV file (`Diwali Sales Data.csv`) is included in this repository al
 ## Project Visualizations
 
 ### 1. Gender-wise Sales Analysis
-![Gender-wise Sales Analysis](images/gender_sales.png)
+![Gender-wise Sales Analysis](gender_sales.png)
 
 ### 2. Age Group Analysis
-![Age Group Analysis](images/age_group_sales.png)
+![Age Group Analysis](age_group.png)
 
 ### 3. State-wise Sales Analysis
-![State-wise Sales Analysis](images/state_sales.png)
+![State-wise Sales Analysis](state_sales.png)
 
 ### 4. Product Category Analysis
-![Product Category Analysis](images/product_category_sales.png)
+![Product Category Analysis](product_category.png)
 
 ## Key Observations
 1. Female customers make up the majority of buyers and have higher purchasing power than male customers.
@@ -79,6 +79,3 @@ This project provided practical experience in data cleaning, data manipulation, 
 2. Install the required Python libraries.
 3. Open the Jupyter Notebook.
 4. Run the cells to explore the analysis.
-
-## Author
-Data Analyst Aspirant
